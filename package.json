@@ -1,0 +1,10 @@
+{
+  "name": "kkung-dodgeball",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node worker.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
